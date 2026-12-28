@@ -233,6 +233,12 @@ Kľúčovú ochrannú funkciu plnia odseky 3 a 4. Odsek 3 podmieňuje fyzické o
 
 Odsek 6 napokon stanovuje zásadu jednotnosti skončenia odberu na úrovni celého objektu spotreby tepla – koncový odberateľ (napríklad spoločenstvo vlastníkov bytov) nemôže odber tepla ukončiť len pre časť objektu (napríklad len pre niektoré byty), čo by inak viedlo k technicky aj ekonomicky neudržateľnej fragmentácii zásobovania jednej budovy. Rozsah ekonomicky oprávnených nákladov a spôsob ich výpočtu podľa odseku 5 stanovuje vykonávací predpis vydaný úradom, čo zabezpečuje jednotnú metodiku výpočtu naprieč celým trhom a predchádza svojvoľnému stanovovaniu týchto nákladov jednotlivými dodávateľmi.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/105/2014](https://obcan.justice.sk/content/public/item/d887dcfc-ff92-4903-b236-465204ecd793) — 30. 6. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-105-2014.md)
+  > „Senát najvyššieho súdu sa stotožnil s právnym názorom krajského súdu. Postavenie účastníka stavebného konania nie je možné vyvodzovať z ust. § 20 ods. 1 zákona č. 657/2004 Z.z. o tepelnej energetike, pretože právny vzťah medzi odberateľom a končeným spotrebiteľom má zmluvný základ. Nemožno súhlasiť so žalobcom, že zmenou stavby v zmysle podanej žiadosti stavebníka je stavebným povolením dotknuté zákonné právo dodávateľa tepla z obnoviteľných zdrojov. Z tohto titulu mu právo účastníka stavebného konania nevyplýva.“
+  *Poznámka:* Rozhodnutie vychádza zo zákona č. 50/1976 Zb. (nahradený zákonom č. 25/2025 Z. z.). Aktuálne znenie § 12 ods. 10 priznáva držiteľovi povolenia na rozvod tepla zabezpečujúcemu centralizované zásobovanie teplom postavenie účastníka konania pri výstavbe sústavy tepelných zariadení na vymedzenom území.
+
 ### § 21
 
 **Doslovné znenie:**
@@ -273,6 +279,14 @@ Odsek 4 zakotvuje prísnejšiu, aktívnu pripájaciu povinnosť pre veľké syst
 Odseky 6 a 7 zavádzajú tzv. pripájaciu prioritu účinného centralizovaného zásobovania teplom pre nové budovy s ročnou potrebou tepla nad 30 MWh a pre hĺbkovo obnovované budovy s obdobnou spotrebou – ak na danom území pôsobí dodávateľ z účinného centralizovaného zásobovania teplom (prípadne z účinného centralizovaného zásobovania teplom z obnoviteľných zdrojov pri hĺbkovej obnove), musí sa taký objekt prednostne napojiť naň, s výnimkou technickej alebo nákladovej neuskutočniteľnosti, prípadne (pri hĺbkovej obnove) ak iné riešenie zabezpečí vyššiu energetickú hospodárnosť budovy. Tento mechanizmus posilňuje postavenie účinných systémov CZT na úkor decentralizovaných alternatív práve tam, kde CZT preukázateľne spĺňa environmentálne parametre.
 
 Odseky 8 až 10 upravujú inštitút technických podmienok pripojenia, ktoré si vypracúva každý držiteľ povolenia na rozvod tepla – ich povinný obsah (pripojenie, technická súčinnosť, odpojenie, riadenie sústavy, technická bezpečnosť), požiadavku primeranosti a nediskriminačnosti, povinnosť zverejnenia na webovom sídle s aspoň mesačným predstihom pred účinnosťou a predloženia ministerstvu, ako aj záväznosť týchto podmienok pre všetkých účastníkov trhu s teplom. Odsek 10 napokon zveruje ministerstvu dohľadovú právomoc vyžiadať si zmenu technických podmienok, ktoré sú v rozpore so zákonom, pričom nečinnosť ministerstva v 30-dňovej lehote má za následok povinnosť držiteľa povolenia zmeniť podmienky v súlade s vlastným predloženým návrhom – ide o obdobnú konštrukciu tichého súhlasu, akú pozná už § 18a pri schvaľovaní plánu prechodu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/44/2019](https://obcan.justice.sk/content/public/item/a926bdc0-f059-4e8c-9f72-86b65e07472b) — 10. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-44-2019.md)
+  > „Kasačný súd sa stotožnil s teleologickým výkladom v bodoch 27 a 28 napadnutého rozsudku krajského súdu. Od projektovanej ročnej potreby tepla vyššej ako 30 mWh uvedenej v § 21 ods. 3 zákona č. 657/2004 Z. z. o tepelnej energetike je nevyhnuté odpočítať zhodnotenie vlastného odpadového tepla samotným objektom spotreby.“
+  >
+  > „Kasačný súd dospel k záveru, že s prihliadnutím na zásadu hospodárnosti prevádzky sústavy tepelných zariadení sa ustanovenie § 21 ods. 3 zákona č. 657/2004 Z. z. vykladá tým spôsobom, že pre účely povinného odberu tepla sa odpočítava preukázateľné pokrytie vlastnej spotreby odpadovým teplom z potravinárskeho chladenia.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 21 ods. 3 účinného k 10. 12. 2018; povinnosť prednostného pokrytia potreby tepla nového objektu spotreby nad 30 MWh upravuje aktuálne znenie v zmenenej podobe v § 21 ods. 6.
 
 ### § 22
 
@@ -337,6 +351,14 @@ Odseky 6, 7 a 9 delegujú na úrad, respektíve ministerstvo, vydanie podrobnýc
 
 ŠTVRTÁ ČASŤ
 OBMEDZUJÚCE OPATRENIA V TEPELNEJ ENERGETIKE
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/44/2019](https://obcan.justice.sk/content/public/item/a926bdc0-f059-4e8c-9f72-86b65e07472b) — 10. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-44-2019.md)
+  > „V danom prípade nemožno aplikovať doslovný (izolovaný) výklad ustanovenia § 21 ods. 3 zákona č. 657/2003 Z. z. (povinný odber tepla), ale systematický a logický výklad. Právo tvorí materiálne a formálne jednotný celok. Jednotlivé ustanovenia zákona o tepelnej energetike sa musia vykladať vo vzájomnej súvislosti, aby tvorili logický celok. Rámec aplikácie ustanovenia § 21 ods. 3 zákona č. 657/2004 Z. z. je daný ustanovením § 25 pod názvom Hospodárnosť tepelných zariadení.“
+  >
+  > „Kasačný súd dospel k záveru, že s prihliadnutím na zásadu hospodárnosti prevádzky sústavy tepelných zariadení sa ustanovenie § 21 ods. 3 zákona č. 657/2004 Z. z. vykladá tým spôsobom, že pre účely povinného odberu tepla sa odpočítava preukázateľné pokrytie vlastnej spotreby odpadovým teplom z potravinárskeho chladenia.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 21 ods. 3 účinného k 10. 12. 2018; povinnosť prednostného pokrytia potreby tepla nového objektu spotreby nad 30 MWh upravuje aktuálne znenie v zmenenej podobe v § 21 ods. 6.
 
 ### § 26
 

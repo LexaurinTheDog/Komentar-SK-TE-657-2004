@@ -184,6 +184,13 @@ Ustanovenie § 38ad je zvláštne tým, že na rozdiel od typického prechodnéh
 
 Praktický dôsledok tohto ustanovenia spočíva v tom, že žiadateľ o osvedčenie, ktorého konanie sa začalo ešte pred 1. augustom 2021, ale v ktorom správny orgán (ministerstvo alebo obec) do tohto dňa nerozhodol, musí počítať s tým, že jeho žiadosť bude posudzovaná podľa nových kritérií a náležitostí platných od uvedeného dňa, a to bez ohľadu na to, že žiadosť bola pôvodne podaná a spracúvaná podľa predchádzajúcej úpravy. Táto konštrukcia je typická pre oblasti, kde zákonodarca sleduje jednotné uplatňovanie aktuálnych vecných kritérií (napríklad energetickej hospodárnosti alebo súladu s koncepciou rozvoja obce) na všetky doposiaľ neukončené žiadosti, aby sa zabránilo vydávaniu osvedčení podľa už prekonaných štandardov tesne pred ich zmenou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžo/1/2021](https://obcan.justice.sk/content/public/item/8df2ab3d-c57d-4041-a2ee-9f52b5f40176) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžo-1-2021.md)
+  > „Keďže aj v prerokúvanej veci ešte konanie nebolo právoplatne skončené, vzťahuje sa naň citované prechodné ustanovenie.“
+  >
+  > „Na základe cit. § 38ad zákona č. 657/2004 Z. z. v znení účinnom od 1. augusta 2021 odporca musí pri rozhodovaní o žiadosti navrhovateľa postupovať podľa zákona v uvedenom znení. Z napadnutého rozhodnutia je zrejmé, že tak odporca nepostupoval, pretože tak v čase jeho vydania postupovať nemusel. Odvolací súd však musí zohľadniť zmenu, ktorú priniesol zákon č. 282/2021 Z. z. a v dôsledku ktorej napadnuté rozhodnutie v čase rozhodovania odvolacieho súdu vychádza z nesprávneho znenia právneho predpisu, teda z nesprávneho právneho posúdenia veci v zmysle § 250j ods. 2 písm. a) OSP.“
+
 ### § 38ae
 
 **Doslovné znenie:**
