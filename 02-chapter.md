@@ -288,6 +288,10 @@ Odseky 8 až 10 upravujú inštitút technických podmienok pripojenia, ktoré s
   > „Kasačný súd dospel k záveru, že s prihliadnutím na zásadu hospodárnosti prevádzky sústavy tepelných zariadení sa ustanovenie § 21 ods. 3 zákona č. 657/2004 Z. z. vykladá tým spôsobom, že pre účely povinného odberu tepla sa odpočítava preukázateľné pokrytie vlastnej spotreby odpadovým teplom z potravinárskeho chladenia.“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 21 ods. 3 účinného k 10. 12. 2018; povinnosť prednostného pokrytia potreby tepla nového objektu spotreby nad 30 MWh upravuje aktuálne znenie v zmenenej podobe v § 21 ods. 6.
 
+**Prednostné pokrytie potreby tepla a stanovisko obce.** V bode 39 súd nad rámec otázky účastníctva uviedol, že prednostné pokrytie potreby tepla podľa vtedajšieho § 21 ods. 3 nepatrilo medzi kritériá hodnotenia žiadosti o záväzné stanovisko podľa § 12 ods. 8. Z tejto poznámky nemožno vyvodiť, že súd rozhodol aj o splnení podmienok samotnej povinnosti odberu. Ide o znenie k 5. 4. 2018.
+
+*NS SR, uznesenie zo dňa 30. 3. 2021, [8Sžk/23/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122666), ECLI:SK:NSSR:2021:5018200513.1.*
+
 ### § 22
 
 **Doslovné znenie:**
@@ -483,3 +487,7 @@ Písmená e) a f) upravujú osobitné právomoci obce súvisiace s riadením sta
 - *NSS SR* [3Svk/42/2022](https://obcan.justice.sk/content/public/item/fc6143b1-7ded-479e-814c-b3d10596c334) — 30. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-42-2022.md)
   > „Podľa kasačného súdu v konaní o vydávaní záväzného stanoviska obce nie je účelom skúmať vplyv výstavby tepelných zariadení na zmluvné vzťahy medzi dodávateľom a odberateľom. Naopak, posudzovanie vplyvu výstavby obcou sleduje verejný záujem na ochrane životného prostredia a hospodárnosti pre spotrebiteľov na vymedzenom území.“
   *Poznámka:* Pasáž reprodukuje záväzný právny názor, ktorý NS SR vyslovil v predchádzajúcom kasačnom konaní v tej istej veci.
+
+**Účel stanoviska obce podľa § 31 písm. c) k 5. 4. 2018.** V pôvodnom kasačnom konaní súd vychádzal z ochrany životného prostredia, hospodárnosti zásobovania a nákladov na teplo pre odberateľov a spotrebiteľov. Ak by účasť dodávateľa závisela od zmluvy so žiadateľom, prehliadol by sa možný vplyv výstavby na ďalšie sústavy v jeho území. Preto mal súd pri žalobe opomenutého účastníka preskúmať polohu pozemkov aj bez takej zmluvy (body 25, 29 až 30 a 35 až 43).
+
+*NS SR, uznesenie zo dňa 30. 3. 2021, [8Sžk/23/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122666), ECLI:SK:NSSR:2021:5018200513.1.*

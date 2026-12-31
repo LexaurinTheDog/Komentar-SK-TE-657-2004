@@ -14,6 +14,8 @@
 
 > „Podľa tzv. negatívnej dôkaznej teórie od nikoho požadovať, aby preukazoval neexistenciu určitej skutočnosti. Za situácie, keď nedošlo k spochybneniu uvedeného dôkazu, nemal žalobca dôvod predkladať nové dôkazy ohľadom vymedzeného územia žalobcu a nebolo to od neho možné ani spravodlivo požadovať.“
 
+**Redakčná poznámka k právnej vete.** V prevzatej právnej vete chýba slovo „nemožno“. Bod 8 odôvodnenia obsahuje spojenie „podľa ktorej nemožno od nikoho požadovať, aby preukazoval neexistenciu určitej skutočnosti“. V tejto veci sa zmeny povolenia týkali prílohy č. 1. Aktuálnosť mapy v prílohe č. 2 žalovaný nespochybnil a ani súd počas konania nenaznačil, že ju považuje za spornú.
+
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)
 
 **K § 31:**
