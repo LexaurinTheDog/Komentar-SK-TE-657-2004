@@ -38,7 +38,7 @@ Vyťažených bolo 10 judikatúrnych téz z 8 miestnych rozhodnutí.
 
 - *NSS SR* [4Svk/13/2024](judikatura/NSS-SR-4Svk-13-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/359bf034-d3cf-4030-872a-0b416b593088)) — 10. 2. 2025, uznesenie, citovaná pasáž
   > „Kasačný súd navyše poznamenáva, že ustanovenie § 12 ods. 10 zákona č. 657/2004 Z. z. napriek tomu, že reflektuje aj na ustanovenia Smernice 2012/27/EÚ, má kogentný charakter a podmienky ním jednoznačne uložené nemôžu byť modifikované rôznorodosťou výkladových pravidiel. Výkladové pravidlá sa zásadne využívajú tam, kde zákon určitú otázku neupravuje vôbec, prípadne ju upravuje nejasne.“
-- *NS SR* [7Sžo/59/2016](judikatura/NS-SR-7Sžo-59-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5)) — 30. 5. 2018, rozsudok, citovaná pasáž
+- *NS SR* [7Sžo/59/2016](judikatura/NS-SR-7Sžo-59-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5)) — 30. 5. 2018, uznesenie, citovaná pasáž
   > „Následnou už zmieňovanou novelou - zákon č. 100/2014 Z. z. bola podmienka podnikateľského statusu fyzickej / právnickej osoby vypustená. Povinnosť aplikovať § 12 zákona č. 657/2004 Z. z. sa teda vzťahuje aj na zámery výstavby zariadení na nepodnikateľský účel. Uvedený záver zároveň zodpovedá aj účelu konania o vydanie záväzného stanoviska, ktorým je predovšetkým ochrana životného prostredia a ochrana koncových odberateľov alebo konečných spotrebiteľov pred zvýšením nákladov za teplo, ktorým sa dodáva teplo z centralizovaného zásobovania teplom (§ 12 ods. 2 a 3 zákona). Táto ochrana má platiť bez ohľadu na to, či výstavbu sústavy tepelných zariadení realizuje podnikateľ, alebo nie.“
 
 ### [§ 10](01-chapter.md)
@@ -48,7 +48,7 @@ Vyťažených bolo 10 judikatúrnych téz z 8 miestnych rozhodnutí.
 
 ### [§ 11](01-chapter.md)
 
-- *NS SR* [7Sžo/59/2016](judikatura/NS-SR-7Sžo-59-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5)) — 30. 5. 2018, rozsudok, citovaná pasáž
+- *NS SR* [7Sžo/59/2016](judikatura/NS-SR-7Sžo-59-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5)) — 30. 5. 2018, uznesenie, citovaná pasáž
   > „Rovnako neobstojí poukaz krajského súdu na § 11 zákona č. 657/2004 Z. z., podľa ktorého mala pre navrhovateľa v súvislosti s výstavbou plynovej kotolne vyplývať iba oznamovacia povinnosť, nakoľko v predmetnej veci polyfunkčná budova je napojená na systém centralizovaného zásobovania teplom, pričom postup podľa § 11 menovaného zákona by poprel zmysel § 12 a taktiež funkcie ktoré plní (§ 12 ods. 2, 3 a 4 zákona č. 657/2004 Z. z.).“
 
 ### [§ 21](02-chapter.md)

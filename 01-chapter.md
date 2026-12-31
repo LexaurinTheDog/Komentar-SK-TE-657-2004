@@ -77,6 +77,10 @@ Tretiu skupinu tvoria pojmy opisujúce technickú infraštruktúru sústavy tepe
 
 Štvrtú skupinu tvoria pojmy súvisiace s decentralizovanou výrobou a modernými formami zásobovania teplom – decentralizovaný zdroj tepla, zdroj tepla v centralizovanom zásobovaní teplom, centralizované zásobovanie teplom, účinné centralizované zásobovanie teplom a účinné centralizované zásobovanie teplom z obnoviteľných zdrojov (písmená v), x), y), z), aa)). Definície písmen z) a aa) transponujú požiadavky práva Európskej únie na energetickú účinnosť centralizovaného zásobovania teplom (smernica o energetickej efektívnosti) a stanovujú konkrétne percentuálne prahy (50 %, resp. 75 % podielu tepla z obnoviteľných zdrojov, odpadového tepla alebo kombinovanej výroby elektriny a tepla), ktoré musí sústava spĺňať, aby sa mohla označovať za „účinnú“. Tento status má priamy dopad na povoľovacie konanie podľa § 12 ods. 5, kde sa chráni existujúce účinné centralizované zásobovanie teplom pred nežiaducou konkurenciou nových zdrojov, ktoré by znížili jeho odber a tým aj jeho hospodárnosť či environmentálny prínos. Definícia odpadového tepla (písmeno af) je kľúčová pre uplatňovanie výnimiek a pre posudzovanie environmentálnych aspektov výstavby nových tepelných zariadení podľa § 12.
 
+**Dodávateľ a hranice územia k 5. 4. 2018.** Pri výklade § 2 písm. d) a q) pre účely účasti na konaní o záväznom stanovisku obce súd rozlíšil dve otázky. Dodávateľ musí mať odberateľov, no nemusí medzi nimi byť práve žiadateľ o stanovisko. O polohe plánovanej stavby vo vymedzenom území rozhodujú hranice tohto územia. Absencia prípojky k objektu sama osebe nevylučuje, že pozemok leží vnútri hraníc (body 17, 18, 34 až 35 a 41 až 42).
+
+*NS SR, uznesenie zo dňa 30. 3. 2021, [8Sžk/23/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122666), ECLI:SK:NSSR:2021:5018200513.1.*
+
 ### § 3
 
 **Doslovné znenie:**
@@ -323,7 +327,7 @@ Odseky 2 a 4 upravujú obsah oznámenia oddelene pre právnickú osobu a fyzick�
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [7Sžo/59/2016](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5) — 30. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-59-2016.md)
+- *NS SR* [7Sžo/59/2016](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5) — 30. 5. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Sžo-59-2016.md)
   > „Rovnako neobstojí poukaz krajského súdu na § 11 zákona č. 657/2004 Z. z., podľa ktorého mala pre navrhovateľa v súvislosti s výstavbou plynovej kotolne vyplývať iba oznamovacia povinnosť, nakoľko v predmetnej veci polyfunkčná budova je napojená na systém centralizovaného zásobovania teplom, pričom postup podľa § 11 menovaného zákona by poprel zmysel § 12 a taktiež funkcie ktoré plní (§ 12 ods. 2, 3 a 4 zákona č. 657/2004 Z. z.).“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 (záväzné stanovisko obce podľa § 12 ods. 8); aktuálne znenie upravuje osvedčenie na výstavbu, ktoré vydáva ministerstvo alebo obec.
 
@@ -370,6 +374,10 @@ Odseky 7 a 10 prepájajú konanie o osvedčení so stavebným konaním a s prero
 
 - *NSS SR* [4Svk/13/2024](https://obcan.justice.sk/content/public/item/359bf034-d3cf-4030-872a-0b416b593088) — 10. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-13-2024.md)
   > „Kasačný súd navyše poznamenáva, že ustanovenie § 12 ods. 10 zákona č. 657/2004 Z. z. napriek tomu, že reflektuje aj na ustanovenia Smernice 2012/27/EÚ, má kogentný charakter a podmienky ním jednoznačne uložené nemôžu byť modifikované rôznorodosťou výkladových pravidiel. Výkladové pravidlá sa zásadne využívajú tam, kde zákon určitú otázku neupravuje vôbec, prípadne ju upravuje nejasne.“
-- *NS SR* [7Sžo/59/2016](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5) — 30. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-59-2016.md)
+- *NS SR* [7Sžo/59/2016](https://obcan.justice.sk/content/public/item/079d6c4f-3319-415e-bb7e-7adeff4842c5) — 30. 5. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Sžo-59-2016.md)
   > „Následnou už zmieňovanou novelou - zákon č. 100/2014 Z. z. bola podmienka podnikateľského statusu fyzickej / právnickej osoby vypustená. Povinnosť aplikovať § 12 zákona č. 657/2004 Z. z. sa teda vzťahuje aj na zámery výstavby zariadení na nepodnikateľský účel. Uvedený záver zároveň zodpovedá aj účelu konania o vydanie záväzného stanoviska, ktorým je predovšetkým ochrana životného prostredia a ochrana koncových odberateľov alebo konečných spotrebiteľov pred zvýšením nákladov za teplo, ktorým sa dodáva teplo z centralizovaného zásobovania teplom (§ 12 ods. 2 a 3 zákona). Táto ochrana má platiť bez ohľadu na to, či výstavbu sústavy tepelných zariadení realizuje podnikateľ, alebo nie.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 (záväzné stanovisko obce podľa § 12 ods. 8); aktuálne znenie upravuje osvedčenie na výstavbu, ktoré vydáva ministerstvo alebo obec.
+
+**Účasť dodávateľa pri záväznom stanovisku obce podľa znenia z 5. 4. 2018.** Pri kotolni s výkonom 235 kW sa cez vtedajší § 12 ods. 9 uplatnil aj odsek 4. Krajský súd požadoval, aby dodávateľ už dodával teplo do dotknutého domu. Najvyšší súd vysvetlil, prečo má dodávateľ záujem na účasti aj bez takého vzťahu. Posúdenie výstavby zahŕňa aj vplyv na hospodárnosť a energetickú efektívnosť iných sústav v území. Po zrušení uznesenia bolo treba dať stranám možnosť vyjadriť sa k polohe pozemkov a predložiť dôkazy (body 1, 4, 21 až 23, 35 až 43).
+
+*NS SR, uznesenie zo dňa 30. 3. 2021, [8Sžk/23/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122666), ECLI:SK:NSSR:2021:5018200513.1.*
